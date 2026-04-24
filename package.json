@@ -1,0 +1,54 @@
+{
+  "name": "zoho-books-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Zoho Books API — manage invoices, sales orders, contacts, items, taxes and more through Claude",
+  "main": "dist/index.js",
+  "bin": {
+    "zoho-books-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --outfile=dist/index.js --external:@modelcontextprotocol/sdk --external:zod",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "zoho",
+    "zoho-books",
+    "accounting",
+    "claude",
+    "ai",
+    "invoices",
+    "erp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ossycodes/zoho-books-mcp.git"
+  },
+  "homepage": "https://github.com/ossycodes/zoho-books-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ossycodes/zoho-books-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.27.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
