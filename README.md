@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ossycodes-zoho-books-mcp-badge.png)](https://mseep.ai/app/ossycodes-zoho-books-mcp)
+
 # zoho-books-mcp
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that gives Claude (and any MCP-compatible AI assistant) full access to the [Zoho Books](https://www.zoho.com/books/) accounting API.
